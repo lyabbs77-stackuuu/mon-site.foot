@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Training Pro</title>
+    <style>
+        /* Couleurs et Base */
+        :root {
+            --pitch-green: #1a472a;
+            --action-lime: #32cd32;
+            --dark-card: #1e1e1e;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: radial-gradient(circle, #2d5a27 0%, #1a3c15 100%);
+            color: white;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: rgba(0, 0, 0, 0.9);
+            padding: 40px 20px;
+            border-bottom: 4px solid var(--action-lime);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        h1 {
+            color: var(--action-lime);
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 2.5rem;
+        }
+
+        /* Conteneur principal */
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        /* Cartes d'exercices */
+        .section-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: var(--dark-card);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #333;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .card:hover img {
+            transform: scale(1.1);
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h2 {
+            color: var(--action-lime);
+            margin-top: 0;
+        }
+
+        /* Bouton d'action */
+        .cta-section {
+            margin: 50px 0;
+            padding: 40px;
+            background: rgba(0,0,0,0.4);
+            border-radius: 20px;
+        }
+
+        button {
+            padding: 15px 40px;
+            background: var(--action-lime);
+            color: black;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            background: white;
+            transform: scale(1.05);
+            box-shadow: 0 0 20px var(--action-lime);
+        }
+
+        footer {
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Football Training Pro</h1>
+    <p>Domine le terrain avec nos exercices d'élite</p>
+</header>
+
+<div class="container">
+    <div class="section-grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6" alt="Dribble">
+            <div class="card-content">
+                <h2>Exercice 1 : Dribble</h2>
+                <p>Améliore ton agilité entre les plots. Vitesse et contrôle rapproché sont les clés.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2" alt="Tir">
+            <div class="card-content">
+                <h2>Exercice 2 : Tir</h2>
+                <p>Travaille ton pied d'appui et ta finition devant le but. Puissance et précision.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521417531039-6c53d0a1c6c8" alt="Contrôle">
+            <div class="card-content">
+                <h2>Exercice 3 : Contrôle</h2>
+                <p>Maîtrise les ballons aériens. Un bon premier contact fait la différence.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <h2>Prêt pour la session ?</h2>
+        <p>Prépare tes crampons, l'entraînement commence maintenant.</p>
+        <button onclick="startTraining()">Lancer la séance</button>
+    </div>
+</div>
+
+<footer>
+    &copy; 2024 Football Training Pro - Deviens une légende.
+</footer>
+
+<script>
+    function startTraining() {
+        alert('C\'est parti Champion ! ⚽\nÉchauffe-toi 5 minutes et commence par les dribbles.');
+    }
+</script>
+
+</body>
+</html>
